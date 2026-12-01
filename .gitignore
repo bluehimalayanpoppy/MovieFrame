@@ -219,4 +219,12 @@ __marimo__/
 
 
 # private training data (not for public repo)
-data/training/
+data/training/*
+!data/training/images/
+data/training/images/*
+!data/training/images/synthetic/
+!data/training/images/big_buck_bunny/
+!data/training/images/sintel/
+!data/training/images/caminandes/
+!data/training/images/elephants_dream/
+!data/training/labels/
