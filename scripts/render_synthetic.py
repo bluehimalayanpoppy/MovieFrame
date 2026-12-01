@@ -162,8 +162,11 @@ def build_scene(spec, toon):
         fs = view_layer.freestyle_settings
         if not fs.linesets:
             fs.linesets.new("lines")
-        fs.linesets[0].linestyle.thickness = 2.0
-        fs.linesets[0].linestyle.color = (0, 0, 0)
+        lineset = fs.linesets[0]
+        if lineset.linestyle is None:  # new linesets can come without a style
+            lineset.linestyle = bpy.data.linestyles.new("lines")
+        lineset.linestyle.thickness = 2.0
+        lineset.linestyle.color = (0, 0, 0)
 
 
 def random_spec():
