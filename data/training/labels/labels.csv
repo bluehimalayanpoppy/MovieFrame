@@ -1,4 +1,104 @@
 filename,source_film,split,2d,3d,cel_shading,notes
+QbFFM8g.jpg,when_marnie_was_there,train,1,0,0,
+Y7YJVIO.jpg,when_marnie_was_there,train,1,0,0,
+hX65L2O.jpg,when_marnie_was_there,train,1,0,0,
+dt3JNRN.jpg,when_marnie_was_there,train,1,0,0,
+1UdlJc1.jpg,when_marnie_was_there,train,1,0,0,
+DweuAJM.jpg,when_marnie_was_there,train,1,0,0,
+VtO6GnG.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. birch bedpost and canopy bed, precise perspective on desk and window, no object to test for volume"
+G2pdUiB.jpg,when_marnie_was_there,train,1,0,0,
+hblYpaZ.jpg,when_marnie_was_there,train,1,0,0,
+EGwIgCh.jpg,when_marnie_was_there,train,1,0,0,
+c4sZrNp.jpg,when_marnie_was_there,train,1,0,0,
+c8H9SVX.jpg,when_marnie_was_there,train,1,0,0,
+ttTWKwr.jpg,when_marnie_was_there,train,1,0,0,
+nRS7JqU.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. lantern lit stairs crowd, figures vary in pose and size, no instancing tell"
+I8cHBIe.jpg,when_marnie_was_there,train,1,0,0,
+CW3CyVU.jpg,when_marnie_was_there,train,1,0,0,
+JitZpKT.jpg,when_marnie_was_there,train,1,0,0,
+axa9HYC.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. hair glow is a lighting and compositing effect, not geometry"
+EXWF0V0.jpg,when_marnie_was_there,train,1,0,0,
+bLA6RPP.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. sun flare and lens effect over lake is compositing, not geometry"
+L3Mps8K.jpg,when_marnie_was_there,train,1,0,0,
+EBkvIsA.jpg,when_marnie_was_there,train,1,0,0,
+XyeL9pC.jpg,when_marnie_was_there,train,1,0,0,
+uPA6Yy2.jpg,when_marnie_was_there,train,1,0,0,
+bKJO3y3.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. victorian bedroom with ornate furniture, precise wall and desk perspective, no volume test object"
+yUoSkxH.jpg,when_marnie_was_there,train,1,0,0,
+vgnZHps.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. many individually flat shaded hands, no repeated instance tell"
+7gppxBh.jpg,when_marnie_was_there,train,1,0,0,
+Pmyuu2s.jpg,when_marnie_was_there,train,1,0,0,
+ruKrrp9.jpg,when_marnie_was_there,train,1,0,0,
+DKZNw4S.jpg,when_marnie_was_there,train,1,0,0,
+MSFXja8.jpg,when_marnie_was_there,train,1,0,0,
+RwKNNFL.jpg,when_marnie_was_there,train,1,0,0,
+QinGu6D.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. childs bedroom with bay window sea view, precise perspective but no volume test object"
+czueZnb.jpg,when_marnie_was_there,train,1,0,0,
+8A9WmCD.jpg,when_marnie_was_there,train,1,0,0,
+5BEDXJk.jpg,when_marnie_was_there,train,1,0,0,
+ey1fIpL.jpg,when_marnie_was_there,train,1,0,0,
+d2K76mU.jpg,when_marnie_was_there,train,1,0,0,3d=0 confirmed. lightning bolts are a digital effect layer over a flat painted tower
+yUvwEO3.jpg,when_marnie_was_there,train,1,0,0,
+40aHndx.jpg,when_marnie_was_there,train,1,0,0,
+9imFQR5.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. rain and lightning are effect layers, character is flat cel"
+YnmsIVc.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. house facade at dusk with girl in lit window, precise perspective but no volume test object"
+2bqE2Ly.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. tear highlights are small painted specular dots, not curved surface cg tells"
+kmoVexq.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. same as above, tear highlights painted not rendered"
+pKXuQ1r.jpg,when_marnie_was_there,train,1,0,0,"unconfirmed source film. fisherman and two girls on boat, characters unrecognized from established cast, verify before finalizing"
+wYX33fR.jpg,when_marnie_was_there,train,1,0,0,"3d=0 confirmed. bedroom scene, precise ceiling and furniture perspective, no volume test object"
+uflXo51.jpg,when_marnie_was_there,train,1,0,0,
+twGlrTc.jpg,when_marnie_was_there,train,1,0,0,
+IhUOwrq.jpg,when_marnie_was_there,train,1,0,0,
+itXuAC2.jpg,ponyo,val,1,0,0,"submarine bubble scene, light beam is a compositing effect not geometry"
+HYIUjzb.jpg,ponyo,val,1,0,0,"fujimoto character, light beams and bubbles are painted effects"
+pPWBStg.jpg,ponyo,val,1,0,0,"many ponyo sister faces individually varied, no instancing tell"
+04t09of.jpg,ponyo,val,1,0,0,
+DZnrZuK.jpg,ponyo,val,1,0,0,
+K38IaTp.jpg,ponyo,val,1,0,0,"painted hillside background, no characters to test"
+9LyWCmS.jpg,ponyo,val,1,0,0,
+v3tYkYq.jpg,ponyo,val,1,0,0,
+nl9thks.jpg,ponyo,val,1,0,0,
+gDXU2kC.jpg,ponyo,val,1,0,0,
+7aIcq0F.jpg,ponyo,val,1,0,0,
+Q2ouDf2.jpg,ponyo,val,1,0,0,"painted harbor town, boats and buildings flat shaded"
+mcdK4J7.jpg,ponyo,val,1,0,0,"painted aerial background, no characters to test"
+JJSdsw6.jpg,ponyo,val,1,0,0,
+VhzgvNu.jpg,ponyo,val,1,0,0,
+G3XMhNU.jpg,ponyo,val,1,0,0,
+bHonnKX.jpg,ponyo,val,1,0,0,lantern glow is a compositing effect
+HDNrZ6W.jpg,ponyo,val,1,0,0,
+K6OUX1G.jpg,ponyo,val,1,0,0,light beams and bubbles are painted effects
+MbhJ8nL.jpg,ponyo,val,1,0,0,"many ponyo sister faces individually varied, no instancing tell"
+WFYXwMR.jpg,ponyo,val,1,0,0,
+iTlPudn.jpg,ponyo,val,1,0,0,
+2oHUjWC.jpg,ponyo,val,1,0,0,"sparkle particles are a hand animated effect layer, no characters to test volume"
+MedMKkN.jpg,ponyo,val,1,0,0,"speed lines are a 2d drawing convention, not motion blur from rendering"
+O8JLBDA.jpg,ponyo,val,1,0,0,"giant wave fish are flat shaded like character art, documented as a hand drawn technique not a cg water sim"
+LjV1mg2.jpg,ponyo,val,1,0,0,
+0kwWGXq.jpg,ponyo,val,1,0,0,
+uDlxmop.jpg,ponyo,val,1,0,0,"wave fish flat shaded, same hand drawn technique as other wave shots"
+CK4pn1e.jpg,ponyo,val,1,0,0,"wave fish flat shaded, car has flat shading despite speed line effect"
+1JTPkyo.jpg,ponyo,val,1,0,0,wave fish flat shaded
+Imlt5ho.jpg,ponyo,val,1,0,0,"leaves are simple flat shapes, no particle sim tell"
+inyAg7W.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+7Sqglcu.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+e7beClA.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+7Z88GIg.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+HcWrXrh.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+iNv5Iny.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+TyOoJ50.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+p0gmuKh.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+I4r30mq.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+Fmvi0K0.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+bmOhWaT.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+DwGUiNm.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+EImM7UV.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+P0Nmeq7.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+0FBeA1G.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+QcJibab.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+eZU8q5b.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+EMFShAq.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
+VRXehTV.jpg,ponyo,val,1,0,0,not visually verified. extrapolated from film wide no cg pattern
 big_buck_bunny_0001.jpg,big_buck_bunny,train,0,1,0,
 big_buck_bunny_0002.jpg,big_buck_bunny,train,0,1,0,
 big_buck_bunny_0003.jpg,big_buck_bunny,train,0,1,0,
@@ -184,3 +284,83 @@ elephants_dream_0023.jpg,elephants_dream,test,0,1,0,
 elephants_dream_0024.jpg,elephants_dream,test,0,1,0,
 elephants_dream_0025.jpg,elephants_dream,test,0,1,0,
 elephants_dream_0026.jpg,elephants_dream,test,0,1,0,
+synth_0001_std.png,synthetic_blender,val,0,1,0,"paired scene 0001, standard principled shading"
+synth_0001_toon.png,synthetic_blender,val,0,1,1,"paired scene 0001, toon shader with outlines"
+synth_0002_std.png,synthetic_blender,train,0,1,0,"paired scene 0002, standard principled shading"
+synth_0002_toon.png,synthetic_blender,train,0,1,1,"paired scene 0002, toon shader with outlines"
+synth_0003_std.png,synthetic_blender,train,0,1,0,"paired scene 0003, standard principled shading"
+synth_0003_toon.png,synthetic_blender,train,0,1,1,"paired scene 0003, toon shader with outlines"
+synth_0004_std.png,synthetic_blender,train,0,1,0,"paired scene 0004, standard principled shading"
+synth_0004_toon.png,synthetic_blender,train,0,1,1,"paired scene 0004, toon shader with outlines"
+synth_0005_std.png,synthetic_blender,train,0,1,0,"paired scene 0005, standard principled shading"
+synth_0005_toon.png,synthetic_blender,train,0,1,1,"paired scene 0005, toon shader with outlines"
+synth_0006_std.png,synthetic_blender,train,0,1,0,"paired scene 0006, standard principled shading"
+synth_0006_toon.png,synthetic_blender,train,0,1,1,"paired scene 0006, toon shader with outlines"
+synth_0007_std.png,synthetic_blender,train,0,1,0,"paired scene 0007, standard principled shading"
+synth_0007_toon.png,synthetic_blender,train,0,1,1,"paired scene 0007, toon shader with outlines"
+synth_0008_std.png,synthetic_blender,train,0,1,0,"paired scene 0008, standard principled shading"
+synth_0008_toon.png,synthetic_blender,train,0,1,1,"paired scene 0008, toon shader with outlines"
+synth_0009_std.png,synthetic_blender,train,0,1,0,"paired scene 0009, standard principled shading"
+synth_0009_toon.png,synthetic_blender,train,0,1,1,"paired scene 0009, toon shader with outlines"
+synth_0010_std.png,synthetic_blender,test,0,1,0,"paired scene 0010, standard principled shading"
+synth_0010_toon.png,synthetic_blender,test,0,1,1,"paired scene 0010, toon shader with outlines"
+synth_0011_std.png,synthetic_blender,val,0,1,0,"paired scene 0011, standard principled shading"
+synth_0011_toon.png,synthetic_blender,val,0,1,1,"paired scene 0011, toon shader with outlines"
+synth_0012_std.png,synthetic_blender,train,0,1,0,"paired scene 0012, standard principled shading"
+synth_0012_toon.png,synthetic_blender,train,0,1,1,"paired scene 0012, toon shader with outlines"
+synth_0013_std.png,synthetic_blender,train,0,1,0,"paired scene 0013, standard principled shading"
+synth_0013_toon.png,synthetic_blender,train,0,1,1,"paired scene 0013, toon shader with outlines"
+synth_0014_std.png,synthetic_blender,train,0,1,0,"paired scene 0014, standard principled shading"
+synth_0014_toon.png,synthetic_blender,train,0,1,1,"paired scene 0014, toon shader with outlines"
+synth_0015_std.png,synthetic_blender,train,0,1,0,"paired scene 0015, standard principled shading"
+synth_0015_toon.png,synthetic_blender,train,0,1,1,"paired scene 0015, toon shader with outlines"
+synth_0016_std.png,synthetic_blender,train,0,1,0,"paired scene 0016, standard principled shading"
+synth_0016_toon.png,synthetic_blender,train,0,1,1,"paired scene 0016, toon shader with outlines"
+synth_0017_std.png,synthetic_blender,train,0,1,0,"paired scene 0017, standard principled shading"
+synth_0017_toon.png,synthetic_blender,train,0,1,1,"paired scene 0017, toon shader with outlines"
+synth_0018_std.png,synthetic_blender,train,0,1,0,"paired scene 0018, standard principled shading"
+synth_0018_toon.png,synthetic_blender,train,0,1,1,"paired scene 0018, toon shader with outlines"
+synth_0019_std.png,synthetic_blender,train,0,1,0,"paired scene 0019, standard principled shading"
+synth_0019_toon.png,synthetic_blender,train,0,1,1,"paired scene 0019, toon shader with outlines"
+synth_0020_std.png,synthetic_blender,test,0,1,0,"paired scene 0020, standard principled shading"
+synth_0020_toon.png,synthetic_blender,test,0,1,1,"paired scene 0020, toon shader with outlines"
+synth_0021_std.png,synthetic_blender,val,0,1,0,"paired scene 0021, standard principled shading"
+synth_0021_toon.png,synthetic_blender,val,0,1,1,"paired scene 0021, toon shader with outlines"
+synth_0022_std.png,synthetic_blender,train,0,1,0,"paired scene 0022, standard principled shading"
+synth_0022_toon.png,synthetic_blender,train,0,1,1,"paired scene 0022, toon shader with outlines"
+synth_0023_std.png,synthetic_blender,train,0,1,0,"paired scene 0023, standard principled shading"
+synth_0023_toon.png,synthetic_blender,train,0,1,1,"paired scene 0023, toon shader with outlines"
+synth_0024_std.png,synthetic_blender,train,0,1,0,"paired scene 0024, standard principled shading"
+synth_0024_toon.png,synthetic_blender,train,0,1,1,"paired scene 0024, toon shader with outlines"
+synth_0025_std.png,synthetic_blender,train,0,1,0,"paired scene 0025, standard principled shading"
+synth_0025_toon.png,synthetic_blender,train,0,1,1,"paired scene 0025, toon shader with outlines"
+synth_0026_std.png,synthetic_blender,train,0,1,0,"paired scene 0026, standard principled shading"
+synth_0026_toon.png,synthetic_blender,train,0,1,1,"paired scene 0026, toon shader with outlines"
+synth_0027_std.png,synthetic_blender,train,0,1,0,"paired scene 0027, standard principled shading"
+synth_0027_toon.png,synthetic_blender,train,0,1,1,"paired scene 0027, toon shader with outlines"
+synth_0028_std.png,synthetic_blender,train,0,1,0,"paired scene 0028, standard principled shading"
+synth_0028_toon.png,synthetic_blender,train,0,1,1,"paired scene 0028, toon shader with outlines"
+synth_0029_std.png,synthetic_blender,train,0,1,0,"paired scene 0029, standard principled shading"
+synth_0029_toon.png,synthetic_blender,train,0,1,1,"paired scene 0029, toon shader with outlines"
+synth_0030_std.png,synthetic_blender,test,0,1,0,"paired scene 0030, standard principled shading"
+synth_0030_toon.png,synthetic_blender,test,0,1,1,"paired scene 0030, toon shader with outlines"
+synth_0031_std.png,synthetic_blender,val,0,1,0,"paired scene 0031, standard principled shading"
+synth_0031_toon.png,synthetic_blender,val,0,1,1,"paired scene 0031, toon shader with outlines"
+synth_0032_std.png,synthetic_blender,train,0,1,0,"paired scene 0032, standard principled shading"
+synth_0032_toon.png,synthetic_blender,train,0,1,1,"paired scene 0032, toon shader with outlines"
+synth_0033_std.png,synthetic_blender,train,0,1,0,"paired scene 0033, standard principled shading"
+synth_0033_toon.png,synthetic_blender,train,0,1,1,"paired scene 0033, toon shader with outlines"
+synth_0034_std.png,synthetic_blender,train,0,1,0,"paired scene 0034, standard principled shading"
+synth_0034_toon.png,synthetic_blender,train,0,1,1,"paired scene 0034, toon shader with outlines"
+synth_0035_std.png,synthetic_blender,train,0,1,0,"paired scene 0035, standard principled shading"
+synth_0035_toon.png,synthetic_blender,train,0,1,1,"paired scene 0035, toon shader with outlines"
+synth_0036_std.png,synthetic_blender,train,0,1,0,"paired scene 0036, standard principled shading"
+synth_0036_toon.png,synthetic_blender,train,0,1,1,"paired scene 0036, toon shader with outlines"
+synth_0037_std.png,synthetic_blender,train,0,1,0,"paired scene 0037, standard principled shading"
+synth_0037_toon.png,synthetic_blender,train,0,1,1,"paired scene 0037, toon shader with outlines"
+synth_0038_std.png,synthetic_blender,train,0,1,0,"paired scene 0038, standard principled shading"
+synth_0038_toon.png,synthetic_blender,train,0,1,1,"paired scene 0038, toon shader with outlines"
+synth_0039_std.png,synthetic_blender,train,0,1,0,"paired scene 0039, standard principled shading"
+synth_0039_toon.png,synthetic_blender,train,0,1,1,"paired scene 0039, toon shader with outlines"
+synth_0040_std.png,synthetic_blender,test,0,1,0,"paired scene 0040, standard principled shading"
+synth_0040_toon.png,synthetic_blender,test,0,1,1,"paired scene 0040, toon shader with outlines"
